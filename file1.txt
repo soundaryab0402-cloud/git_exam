@@ -1,1 +1,1 @@
-experiment 1 : setup basic commands
+experiment 1 : setup basic commands in git bash
